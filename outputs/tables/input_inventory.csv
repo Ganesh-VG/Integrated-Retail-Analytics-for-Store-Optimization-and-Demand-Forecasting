@@ -1,0 +1,4 @@
+File,Rows,Grain
+sales data-set.csv,421570,Store / Dept / week
+Features data set.csv,8190,Store / week
+stores data-set.csv,45,Store

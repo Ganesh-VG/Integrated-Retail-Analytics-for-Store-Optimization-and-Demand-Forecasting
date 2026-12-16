@@ -1,0 +1,31 @@
+{
+  "environment": {
+    "python": "3.11.5",
+    "pandas": "2.2.3",
+    "numpy": "2.1.1",
+    "scikit-learn": "1.5.2"
+  },
+  "forecast_models": [
+    {
+      "Horizon_Weeks": 1,
+      "Selected_Approach": "Forest: external",
+      "Train_Through": "2012-10-26",
+      "Future_Target": "2012-11-02",
+      "Artifact": "forecast_1_week.joblib"
+    },
+    {
+      "Horizon_Weeks": 13,
+      "Selected_Approach": "Year-ago sales",
+      "Train_Through": "2012-10-26",
+      "Future_Target": "2013-01-25",
+      "Artifact": "forecast_13_week.joblib"
+    },
+    {
+      "Horizon_Weeks": 52,
+      "Selected_Approach": "Predefined seasonal planning baseline",
+      "Train_Through": "2012-10-26",
+      "Future_Target": "Each of the next 52 weeks",
+      "Artifact": "annual_planning_baseline.joblib"
+    }
+  ]
+}
