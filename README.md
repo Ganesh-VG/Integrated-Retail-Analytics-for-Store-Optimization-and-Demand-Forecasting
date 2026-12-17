@@ -1,8 +1,8 @@
-# Integrated Retail Analytics: guided project
+# Integrated Retail Analytics
 
 Start with **[notebooks/Retail_Analytics_Guided.ipynb](notebooks/Retail_Analytics_Guided.ipynb)**. It is the single learning and presentation path. Read each explanation, run its code, and discuss its result before moving to the next section.
 
-The notebook is arranged as small numbered steps, with clickable chapter links at the beginning. Each code cell has at most 15 lines, with an explanation of its purpose and guidance on inspecting the result. A short Python/pandas glossary introduces common commands. Each section ends with a “Pause and explain” prompt. The one-week and thirteen-week forecast walkthroughs show preparation, training, prediction, selection, and scoring separately.
+The notebook is arranged as small numbered steps, with clickable chapter links at the beginning. Each code cell has at most 15 lines, with an explanation of its purpose and guidance on inspecting the result. The one-week and thirteen-week forecast walkthroughs show preparation, training, prediction, selection, and scoring separately.
 
 The project follows [Project Description.md](Project%20Description.md) and [Evaluation Criteria of Project.md](Evaluation%20Criteria%20of%20Project.md). It analyzes the supplied sample CSV files. The original notebook remains available as reference.
 
